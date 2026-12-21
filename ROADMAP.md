@@ -2,11 +2,13 @@
 
 ## Initial version — diary basics
 
-1. Support entry creation and reading. Decide whether saved entries are permanent or can be edited/deleted before implementing mutation behavior.
+1. Support entry creation and reading, treating saved entries as permanent like a paper diary.
 2. Simplify the UI to an entry list and calendar; selecting a date shows its entries.
 3. Keep the existing embedding and attribute-generation behavior for now, including tags such as people, places, mood, and topics.
 
 The first version is about reliable journaling and date-based browsing. Embeddings and extracted attributes remain as they are for now; revisit which attributes to generate and how to use them later. They are not a requirement to ship search or analysis now.
+
+Editing and deletion are optional future possibilities, not part of the initial version. Revisit them only if the product direction changes.
 
 ### Explicitly deferred
 

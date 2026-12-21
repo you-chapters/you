@@ -4,7 +4,7 @@ YOU is a private diary: write entries, revisit them by date, and keep the data n
 
 ## Starting scope
 
-- Create and view diary entries. Whether entries can be edited or deleted is still under discussion; the product may treat saved entries as permanent, like a paper diary.
+- Create and view diary entries. Treat saved entries as permanent, like a paper diary; editing and deletion are optional future possibilities, not part of the initial scope.
 - Browse entries in a simple list and a calendar; selecting a date shows its entries.
 - Keep the existing embedding and attribute-generation behavior for now, including extracted tags such as people, places, mood, and topics.
 - Keep the UI focused on writing and reading entries, not analysis dashboards.

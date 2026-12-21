@@ -11,7 +11,7 @@ Start with a small, dependable diary:
 
 - Entries support creation and reading.
 - The UI focuses on an entry list and a calendar. Selecting a date shows that day's entries.
-- Whether entries can be edited or deleted is undecided. The product may treat saved entries as permanent, like a paper diary; do not assume mutable CRUD until this is resolved.
+- Treat saved entries as permanent, like a paper diary. Editing and deletion are optional future possibilities, not initial requirements; only implement them if this direction is explicitly revisited.
 - Keep the existing embedding and attribute-generation behavior for now, including extracted tags such as people, places, mood, and topics. Revisit the generated attributes later.
 - Embeddings and attributes are stored for future use; the initial UI does not need semantic search, Q&A, or analytics built on them.
 
@@ -26,7 +26,7 @@ The exact API contract and calendar interaction should be documented in the impl
 ## Product principles
 
 - Diary entries are private user data; preserve user-level access controls throughout retrieval and mutation.
-- Entry permanence versus editing/deletion is an open product decision. Do not implement entry mutation or deletion until that decision is made.
+- Treat entries as permanent by default. Do not implement editing or deletion in the initial version; they remain optional ideas to revisit later.
 - Keep the existing embedding and attribute-generation behavior for now; revisit its scope and fields separately.
 - Keep the first release focused on writing, reading, and date-based browsing. Treat search, Q&A, narratives, phases, and other analysis as deferred.
 
