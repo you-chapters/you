@@ -4,13 +4,12 @@ YOU is a private diary: write entries, revisit them by date, and keep the data n
 
 ## Starting scope
 
-- Create, view, edit, and delete diary entries.
+- Create and view diary entries. Whether entries can be edited or deleted is still under discussion; the product may treat saved entries as permanent, like a paper diary.
 - Browse entries in a simple list and a calendar; selecting a date shows its entries.
-- Generate and store an embedding for each entry.
-- Extract basic people and place tags asynchronously, where practical.
+- Keep the existing embedding and attribute-generation behavior for now, including extracted tags such as people, places, mood, and topics.
 - Keep the UI focused on writing and reading entries, not analysis dashboards.
 
-Embeddings and extracted tags are stored for later experimentation. The initial app does not need to use them for search, Q&A, narratives, or insights.
+Embeddings and extracted attributes are stored for later experimentation. Revisit which attributes to generate and how to use them later; the initial app does not need search, Q&A, narratives, or insights.
 
 ## Out of scope for the initial version
 
@@ -27,4 +26,4 @@ This repository contains product direction and planning. The application code is
 - `../you-api` — FastAPI, AWS Lambda, and DynamoDB
 - `../you-ui` — React SPA
 
-The API and UI are separate services, authenticated with Cognito. The API owns entry persistence and the asynchronous embedding/tagging pipeline; the UI presents the entry list and calendar.
+The API and UI are separate services, authenticated with Cognito. The API owns entry persistence and the asynchronous embedding/attribute-generation pipeline; the UI presents the entry list and calendar.
